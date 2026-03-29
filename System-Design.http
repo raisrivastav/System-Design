@@ -1,0 +1,6 @@
+@System_Design_HostAddress = http://localhost:5197
+
+GET {{System_Design_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
